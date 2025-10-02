@@ -1,0 +1,3 @@
+1. Improve my Git and GitHub skills for real-world projects.
+2. Learn how to deploy a Node.js project successfully.
+3. Strengthen my understanding of backend web development.
